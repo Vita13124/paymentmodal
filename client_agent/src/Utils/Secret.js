@@ -1,0 +1,1 @@
+export const SPECIAL_KEY = "c@(%vGEmh]K<w846U"

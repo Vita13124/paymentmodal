@@ -1,0 +1,56 @@
+.ant-select-selector{
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-style: solid;
+    border-right-style: solid;
+    border-bottom-style: solid;
+    border-left-style: solid;
+    border-top-color: rgb(115, 130, 151);
+    border-right-color: rgb(115, 130, 151);
+    border-bottom-color: rgb(115, 130, 151);
+    border-left-color: rgb(115, 130, 151);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    box-shadow: 0px 0px;
+    padding-right: 10px;
+    background-color: #1a2241a4!important;
+    color: whitesmoke;
+    font-size: 17px;
+    line-height: 140%;
+    min-width: 240px;
+    width: 100%;
+    min-height: 36px;
+    height: 36px;
+    max-height: 36px;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    transition-property: all;
+    color:whitesmoke;
+}
+:where(.css-dev-only-do-not-override-240cud).ant-select .ant-select-arrow{
+    color:whitesmoke;
+}
+:where(.css-dev-only-do-not-override-240cud).ant-select-multiple .ant-select-selection-overflow .ant-select-selection-item-content{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gold;
+    color:black;
+    border-radius: 10px;
+}
+:where(.css-dev-only-do-not-override-240cud).ant-select-multiple .ant-select-selection-overflow .ant-select-selection-item-remove{
+    color:whitesmoke;
+}
+:where(.css-dev-only-do-not-override-240cud).ant-select-dropdown{
+    color:gold;
+    background: #1a2241;
+}
+.ant-select-item-option-content{
+    color:whitesmoke;
+}

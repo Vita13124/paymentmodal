@@ -1,0 +1,334 @@
+.modalBackground {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(6, 7, 15, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 100001;
+    padding: 20px;
+    animation: fadeInBg 0.3s ease-in-out;
+}
+
+@keyframes fadeInBg {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.contentElement {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px 20px 20px;
+    border-radius: 18px;
+
+    /* 🎨 Стеклянный фон */
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    animation: scaleIn 0.3s ease-out;
+}
+
+.contentElement::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    background: radial-gradient(
+        700px 250px at 50% -10%,
+        rgba(0, 200, 120, 0.18),
+        transparent 70%
+    );
+    z-index: 0;
+}
+
+.contentElement > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Верхняя панель с названием и крестиком */
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.closeContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #ffffff;
+    opacity: 0.7;
+    transition: all 0.25s ease;
+    z-index: 10;
+}
+
+.closeContainer:hover {
+    color: #ff4d4d;
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+/* Контент */
+.element {
+    position: relative;
+    width: 100%;
+    padding: 10px 0;
+    z-index: 3;
+}
+
+/* Анимации появления/исчезновения */
+.fadeIn {
+    animation: fadeIn 0.3s ease-in-out forwards;
+}
+.fadeOut {
+    animation: fadeOut 0.15s ease-in-out forwards;
+}
+
+@keyframes scaleIn {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.3;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+}
+
+/* 📱 Мобильная адаптация */
+@media screen and (max-width: 600px) {
+    .contentElement {
+        max-width: 100%;
+        border-radius: 16px;
+        padding: 20px 16px;
+        gap: 15px;
+    }
+
+    .wrapper {
+        font-size: 1rem;
+    }
+
+    .name {
+        font-size: 1.1rem;
+    }
+
+    .closeContainer {
+        font-size: 1rem;
+    }
+}
+.modalBackground {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(6, 7, 15, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 100001;
+    padding: 20px;
+    animation: fadeInBg 0.3s ease-in-out;
+}
+
+@keyframes fadeInBg {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.contentElement {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px 20px 20px;
+    border-radius: 18px;
+
+    /* 🎨 Стеклянный фон */
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    animation: scaleIn 0.3s ease-out;
+}
+
+.contentElement::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    background: radial-gradient(
+        700px 250px at 50% -10%,
+        rgba(0, 200, 120, 0.18),
+        transparent 70%
+    );
+    z-index: 0;
+}
+
+.contentElement > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Верхняя панель с названием и крестиком */
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.closeContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #ffffff;
+    opacity: 0.7;
+    transition: all 0.25s ease;
+    z-index: 10;
+}
+
+.closeContainer:hover {
+    color: #ff4d4d;
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+/* Контент */
+.element {
+    position: relative;
+    width: 100%;
+    padding: 10px 0;
+    z-index: 3;
+}
+
+/* Анимации появления/исчезновения */
+.fadeIn {
+    animation: fadeIn 0.3s ease-in-out forwards;
+}
+.fadeOut {
+    animation: fadeOut 0.15s ease-in-out forwards;
+}
+
+@keyframes scaleIn {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.3;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+}
+
+/* 📱 Мобильная адаптация */
+@media screen and (max-width: 600px) {
+    .contentElement {
+        max-width: 100%;
+        border-radius: 16px;
+        padding: 20px 16px;
+        gap: 15px;
+    }
+
+    .wrapper {
+        font-size: 1rem;
+    }
+
+    .name {
+        font-size: 1.1rem;
+    }
+
+    .closeContainer {
+        font-size: 1rem;
+    }
+}

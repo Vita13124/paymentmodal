@@ -1,0 +1,179 @@
+.toast {
+    display: block;
+    position: relative;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 18px 35px 18px 25px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    transform: translateX(0%);
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.35);
+    z-index: 100;
+    animation: fadeIn 0.6s ease-out;
+    animation-fill-mode: forwards;
+}
+
+/* Светящееся поле позади */
+.toast::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: radial-gradient(
+        400px 200px at 50% -10%,
+        rgba(0, 255, 120, 0.15),
+        transparent 70%
+    );
+    z-index: 0;
+}
+
+/* Контент */
+.toast .toast-content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+/* Галочка */
+.toast-content .check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    min-width: 36px;
+    background: linear-gradient(135deg, #00c47d, #00995d);
+    color: #fff;
+    font-size: 18px;
+    border-radius: 50%;
+    box-shadow: 0 0 14px rgba(0, 200, 120, 0.6);
+}
+
+/* Текст */
+.toast-content .message {
+    margin: 0 18px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    font-family: "Poppins", sans-serif;
+}
+
+.message.text.text-1 {
+    font-weight: 600;
+    color: #eaffef;
+}
+
+.message span {
+    color: #38ff9e;
+}
+
+/* Кнопка закрытия */
+.toast .close {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    padding: 6px;
+    cursor: pointer;
+    color: #ff4d4d;
+    font-size: 1.1rem;
+    opacity: 0.7;
+    z-index: 3;
+    transition: 0.2s;
+}
+
+.toast .close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Прогресс-бар */
+.toast .progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+}
+
+.toast .progress::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, #00c47d, #00995d);
+    animation: progress 3s linear forwards;
+}
+
+.toast .progress.red::before {
+    background: linear-gradient(90deg, #ff3d3d, #b30000);
+}
+
+/* Активность / деактивация */
+.toast.active {
+    transform: translateX(0%);
+}
+.toast.disable {
+    animation: fadeOut 0.4s ease-in-out;
+    animation-fill-mode: forwards;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+@keyframes progress {
+    100% {
+        right: 100%;
+    }
+}
+
+/* Вариант синего “инфо” */
+.toast-contentInf .infor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    min-width: 36px;
+    background: linear-gradient(135deg, #5b8cff, #2f2fe5);
+    color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(90, 140, 255, 0.6);
+}
+
+/* Прогресс для инфо */
+.toast .progressInf::before {
+    background: linear-gradient(90deg, #5b8cff, #2f2fe5);
+}
+
+/* Скрытие по умолчанию */
+.toast:not(.show) {
+    display: block !important;
+}
+
+/* Hover для закрытия */
+.hover_close:hover {
+    color: #ff4d4d !important;
+}

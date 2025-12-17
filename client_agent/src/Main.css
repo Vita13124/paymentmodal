@@ -1,0 +1,398 @@
+* {
+    box-sizing: border-box;
+}
+:root {
+    --icon-vk: #07f;
+    --icon-vk-hover: #006be5;
+    --icon-youtube: red;
+    --icon-youtube-hover: #e50000;
+    --icon-discord: #5865f2;
+    --icon-discord-hover: #4856f0;
+    --color-accent: #0af;
+    --color-background: white;
+    --stroke-width: calc(1em / 16);
+    --font-size: 10vmin;
+    --font-weight: 700;
+    --letter-spacing: calc(1em / 8);
+}
+body{
+    min-height: 100vh;
+
+}
+
+
+/*h1, p,h2 {*/
+/*    background-clip: text;*/
+/*    background-image: linear-gradient(to right, #09f1b8, #00a2ff, #ff00d2, #fed90f);*/
+/*    color: var(--color-background);*/
+/*    font-size: 30px;*/
+/*    font-weight: 700;*/
+/*    letter-spacing: var(--letter-spacing);*/
+/*    padding: calc(--stroke-width / 2);*/
+/*    -webkit-text-stroke-color: transparent;*/
+/*    -webkit-text-stroke-width: var(--stroke-width);*/
+
+
+/*}*/
+.container_main {
+    background-color: #000000;
+    min-height: 100vh;
+}
+
+.container_main h1, h2 {
+    text-align: center;
+    color: white;
+    font-family: "Montserrat",sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 1;
+}
+.container_main h2{
+    line-height: 35px;
+    text-align: center;
+    color: white;
+    font-family: "Montserrat",sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+
+}
+.container_main p{
+    text-align: center;
+    color: white;
+    font-family: "Montserrat",sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+.container_main span{
+    color: greenyellow;
+}
+.container_main h1 span{
+    color:greenyellow ;
+}
+.container_main .content{
+    display: flex;
+    flex-direction: row;
+    row-gap: 30px;
+
+}
+.container_main img{
+    margin-right: 40px;
+
+    /*width: auto;*/
+    /*height: auto;*/
+    animation: zoom 1s infinite alternate; /* Создаем бесконечную анимацию с альтернирующими масштабами */
+
+}
+.content-img{
+    display: block;
+    margin-top: 50px;
+}
+@keyframes zoom {
+    0% {
+        transform: scale(1); /* Начальный масштаб (нет масштабирования) */
+    }
+    100% {
+        transform: scale(1.1); /* Конечный масштаб (увеличение на 10%) */
+    }
+}
+.content-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 20px;
+    margin-right: 20px;
+    /*max-width: 900px;*/
+
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0; /* Начальная прозрачность: 0 (невидимый) */
+    }
+    to {
+        opacity: 1; /* Конечная прозрачность: 1 (полностью видимый) */
+    }
+}
+.fadeIn{
+    animation: fadeIn 2s ease-in-out; /* Длительность 1 секунда с плавным входом и выходом */
+}
+
+.bubbly-button {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    display: inline-block;
+    font-size: 1em;
+    padding: 1em 2em;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: #ff0081;
+    color: #fff;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: transform ease-in 0.1s, box-shadow ease-in 0.25s;
+    box-shadow: 0 2px 25px rgba(255, 0, 130, 0.5);
+}
+.bubbly-button:focus {
+    outline: 0;
+}
+.bubbly-button:before, .bubbly-button:after {
+    position: absolute;
+    content: '';
+    display: block;
+    width: 140%;
+    height: 100%;
+    left: -20%;
+    z-index: -1000;
+    transition: all ease-in-out 0.5s;
+    background-repeat: no-repeat;
+}
+.bubbly-button:before {
+    display: none;
+    top: -75%;
+    background-image: radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, transparent 20%, #ff0081 20%, transparent 30%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, transparent 10%, #ff0081 15%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%);
+    background-size: 10% 10%, 20% 20%, 15% 15%, 20% 20%, 18% 18%, 10% 10%, 15% 15%, 10% 10%, 18% 18%;
+}
+.bubbly-button:after {
+    display: none;
+    bottom: -75%;
+    background-image: radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, transparent 10%, #ff0081 15%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%), radial-gradient(circle, #ff0081 20%, transparent 20%);
+    background-size: 15% 15%, 20% 20%, 18% 18%, 20% 20%, 15% 15%, 10% 10%, 20% 20%;
+}
+.bubbly-button:active {
+    transform: scale(0.9);
+    background-color: #e60074;
+    box-shadow: 0 2px 25px rgba(255, 0, 130, 0.2);
+}
+.bubbly-button.animate:before {
+    display: block;
+    animation: topBubbles ease-in-out 0.75s forwards;
+}
+.bubbly-button.animate:after {
+    display: block;
+    animation: bottomBubbles ease-in-out 0.75s forwards;
+}
+@keyframes topBubbles {
+    0% {
+        background-position: 5% 90%, 10% 90%, 10% 90%, 15% 90%, 25% 90%, 25% 90%, 40% 90%, 55% 90%, 70% 90%;
+    }
+    50% {
+        background-position: 0% 80%, 0% 20%, 10% 40%, 20% 0%, 30% 30%, 22% 50%, 50% 50%, 65% 20%, 90% 30%;
+    }
+    100% {
+        background-position: 0% 70%, 0% 10%, 10% 30%, 20% -10%, 30% 20%, 22% 40%, 50% 40%, 65% 10%, 90% 20%;
+        background-size: 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
+    }
+}
+@keyframes bottomBubbles {
+    0% {
+        background-position: 10% -10%, 30% 10%, 55% -10%, 70% -10%, 85% -10%, 70% -10%, 70% 0%;
+    }
+    50% {
+        background-position: 0% 80%, 20% 80%, 45% 60%, 60% 100%, 75% 70%, 95% 60%, 105% 0%;
+    }
+    100% {
+        background-position: 0% 90%, 20% 90%, 45% 70%, 60% 110%, 75% 80%, 95% 70%, 110% 10%;
+        background-size: 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
+    }
+}
+.content_icons_main{
+    position: absolute;
+    top: 80px;
+    left: 0;
+    z-index: 2;
+
+}
+.block_button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inf_us{
+    min-height: 100vh;
+    background-color: #e60074;
+}
+@media (max-width: 1056px) {
+
+    .container_main img {
+        display: none; /* Скрываем изображение */
+    }
+    .content-text{
+
+        /*justify-content: center;*/
+    }
+    .container_main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+.inf_about_us{
+    color: white;
+    text-align: left;
+    /*letter-spacing: 0.1em;*/
+    /*line-height: 1.2;*/
+}
+.block_us{
+    padding: 30px;
+    /*max-width: 900px; !* Максимальная ширина блока с текстом *!*/
+    border-radius: 20px;
+    /*background: linear-gradient(331.49deg, rgba(75, 135, 148, 0.1) -1.05%, rgba(255, 255, 255, 0) 23.13%), radial-gradient(102.7% 102.44% at 0px -1.46%, rgba(26, 136, 243, 0.5) 0px, rgba(10, 16, 30, 0) 100%), linear-gradient(313.94deg, rgb(75, 95, 139) -1.46%, rgba(20, 27, 46, 0.6) 101.92%);*/
+    font-size: 20px;
+
+    display: flex;
+    justify-content: flex-end;
+    max-width: 900px;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+.home-page {
+    margin:30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+
+
+
+}
+.block_us strong{
+    color: #ff0081;
+    /*text-shadow: 0 0 20px rgba(10, 175, 230, 1),  0 0 20px rgba(10, 175, 230, 0);*/
+    font-size: 25px;
+}
+
+.bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(15, 1, 35, 0.75) 21%, rgba(10,44,55,1) 66%);
+    animation: gradient 15s ease infinite;
+    background-size: 400% 400%;
+    background-attachment: fixed;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.discord_block{
+    display: flex;
+    justify-content: center;
+}
+/*.inf_about_us strong{*/
+/*    color: #ff0081;*/
+/*    !*text-shadow: 0 0 20px rgba(10, 175, 230, 1),  0 0 20px rgba(10, 175, 230, 0);*!*/
+/*    font-size: 30px;*/
+/*    margin-bottom: 30px;*/
+/*    opacity: 1;*/
+/*}*/
+.mechanics_span {
+    color: #ff0081;
+    font-size: 22px;
+    font-weight: 400;
+}
+.inf_about_us a{
+    color: #84d900;
+    /*text-shadow: 0 0 20px rgba(10, 175, 230, 1),  0 0 20px rgba(10, 175, 230, 0);*/
+    font-size: 30px;
+    text-decoration: none;
+    margin-bottom: 30px;
+    opacity: 1;
+
+}
+.inf_about_a{
+    margin-bottom: 10px;
+}
+.tg_ref {
+    color: #ff0081!important;
+    font-size: 21px!important;
+}
+.discord_block img{
+    cursor: pointer;
+    -webkit-filter: drop-shadow(0 0 16px var(--icon-discord));
+    filter: drop-shadow(0 0 16px var(--icon-discord));
+    transition: -webkit-filter .2s ease;
+    transition: filter .2s ease;
+    transition: filter .2s ease,-webkit-filter .2s ease;
+    will-change: filter;
+}
+.icon-discord{
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-right: 5px;
+    -webkit-filter: drop-shadow(0 0 16px var(--icon-discord));
+    filter: drop-shadow(0 0 16px var(--icon-discord));
+    transition: -webkit-filter .2s ease;
+    transition: filter .2s ease;
+    transition: filter .2s ease,-webkit-filter .2s ease;
+    will-change: filter;
+}
+.bg_title{
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+.bg_title_text{
+    color: #ff0081;
+    text-align: center;
+
+    font-size: 35px;
+
+}
+.inf_about_us h1,p , h2,h3{
+    text-align: left;
+
+    font-family: "Montserrat",sans-serif;
+
+}
+.inf_about_us h2{
+    font-size: 25px;
+    font-weight: 400;
+}
+.inf_about_us p{
+    font-size: 21px;
+    font-weight: 100;
+    font-family: "Montserrat",sans-serif;
+
+
+}
+
+.bg_title a{
+    text-decoration: none;
+}
+.inf_about_us h1{
+    font-weight: 800;
+}
+@media (max-width: 925px) {
+    .block_us {
+        max-width: 650px !important;
+    }
+}
+@media (max-width: 500px) {
+    .block_us {
+        max-width: 400px !important;
+    }
+}
+.continue_last_block{
+    max-width: 900px;
+}
+.continue_last_block p{
+    text-align: left;
+    color: white;
+    font-family: "Montserrat",sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}

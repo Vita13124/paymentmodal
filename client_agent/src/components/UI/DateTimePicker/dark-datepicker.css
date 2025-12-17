@@ -1,0 +1,38 @@
+/* dark-datepicker.css */
+
+.dark-datepicker {
+    background-color: #1a1b26;
+    color: white;
+    border-radius: 8px;
+    padding: 8px;
+  }
+  
+  .dark-datepicker .react-datepicker__header {
+    background-color: #1a1b26;
+    border-bottom: 1px solid #2e2e3e;
+  }
+  
+  .dark-datepicker .react-datepicker__day,
+  .dark-datepicker .react-datepicker__time-name {
+    color: #e0e0e0;
+  }
+  
+  .dark-datepicker .react-datepicker__day--selected,
+  .dark-datepicker .react-datepicker__day--keyboard-selected {
+    background-color: #2563eb;
+    color: white;
+  }
+  
+  .dark-datepicker .react-datepicker__time-container {
+    background-color: #1a1b26;
+    border-left: 1px solid #2e2e3e;
+  }
+  
+  .dark-datepicker .react-datepicker-time__header {
+    color: white;
+  }
+  
+  .dark-datepicker .react-datepicker__current-month {
+    color: white;
+  }
+  

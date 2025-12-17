@@ -1,0 +1,96 @@
+
+
+
+.toast .toast-content {
+    display: flex;
+    align-items: center;
+}
+
+.toast-content .check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    min-width: 35px;
+    background-color: green !important;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 50%;
+}
+
+.toast-content .message {
+    display: flex;
+    flex-direction: row;
+    margin: 0 20px;
+}
+
+.message.text {
+    font-size: 16px;
+    font-weight: 400;
+    color: whitesmoke;
+    font-family: Poppins, sans-serif
+}
+
+.message.text.text-1 {
+    font-weight: 600;
+    color: whitesmoke;
+}
+
+.toastErr .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    padding: 5px;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.toastErr .close:hover {
+    opacity: 1;
+}
+
+.toastErr .progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+
+}
+.progress{
+    background-color: #0cbbda!important;
+}
+
+.toastErr .progress:before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background-color: green !important;
+}
+
+.progress.active:before {
+    animation: progress 3s linear forwards;
+}
+@keyframes progress {
+    100% {
+        right: 100%;
+    }
+}
+.toastErr:not(.show){
+    display: block !important;
+}
+.fa-xmark.close{
+    color:red;
+}
+.fa.close:hover{
+    color:red;
+    border: none !important; /* Или border: 0; */
+
+}
+.hover_close:hover{
+    color: red !important;
+
+}
