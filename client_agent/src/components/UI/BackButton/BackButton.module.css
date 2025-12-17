@@ -1,0 +1,15 @@
+.button{
+    cursor: pointer;
+    text-align: center;
+    font-size: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    width:39px;
+    height:39px;
+    border-radius: 10px;
+
+
+
+}

@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+    --yellow: linear-gradient(180deg, #F8D49A -146.42%, #FAD79D -46.42%);
+    --orange: #fca61f;
+    --black: #242d49;
+    --gray: #788097;
+    --purple: linear-gradient(180deg, #BB67FF 0%, #C484F3 100%);
+    --pink: #FF919D;
+    --glass: rgba(255, 255, 255, 0.54);
+    --boxShadow: 0px 19px 60px rgb(0 0 0 / 8%);
+    --smboxShadow: -79px 51px 60px rgba(0, 0, 0, 0.08);
+    --activeItem: #f799a354;
+    --background_gold_dop:radial-gradient(ellipse farthest-corner at right bottom, #fedb37 0%, #FDB931 8%, #9f7928 30%, #8a6e2f 40%, transparent 80%),
+    radial-gradient(ellipse farthest-corner at left top, #ffffff 0%, #ffffac 8%, #d1b464 25%, #5d4a1f 62.5%, #5d4a1f 100%)
+}
+.custom-range-picker .ant-picker-input input {
+    /*background-color: #181c3d;*/
+    color: #ffffff;
+}
+.submitBlue {
+    font-family: 'Roboto Slab', serif;
+    background-color: #08d;
+    border-radius: 12px;
+    border: 0;
+    box-sizing: border-box;
+    color: #eee;
+    cursor: pointer;
+    font-size: 18px;
+    height: 50px;
+    margin-top: 20px;
+    text-align: center;
+}
+.submitBtn{
+    font-family: Popins,sans-serif;
+    background-color: #1a2241;
+    border-radius: 12px;
+    border: 0;
+    box-sizing: border-box;
+    color: #eee;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 10px;
+    height: auto;
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.3s, filter 0.3s;
+
+}
+.submitBtn:hover{
+    background: #2b3d84;
+
+}
+.submitBtn.succses{
+    background: rgb(25, 135, 84);
+}
+.submitButton{
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px;
+    color: rgb(255, 255, 255);
+    color: black;
+    font-size: 13px;
+    line-height: 1.2;
+    transition: background 0.3s, filter 0.3s;
+    cursor: pointer;
+    background: var(--background_gold_dop);
+}
+.eye_password{
+    color: #fff;
+    cursor: pointer;
+    position: absolute;
+    right: 6px;
+    top: 11px;
+}
+
+.custom-range-picker .ant-picker-dropdown {
+    background-color: #ffffff; /* Белый фон для календаря */
+}
+
+.custom-range-picker .ant-picker-dropdown.ant-picker-dropdown-placement-bottomLeft .ant-picker-content {
+    background-color: #ffffff; /* Белый фон для контента календаря */
+}
+
+.dark-theme .custom-range-picker .ant-picker-dropdown {
+    background-color: #181c3d; /* Темный фон для календаря */
+}
+
+.dark-theme .custom-range-picker .ant-picker-dropdown.ant-picker-dropdown-placement-bottomLeft .ant-picker-content {
+    background-color: #181c3d; /* Темный фон для контента календаря */
+}
+body{
+    background-color: #06070f;;
+}
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.fade_element {
+    opacity: 0;
+    animation: fade-in 0.5s ease-in-out forwards;
+}
+.button-gold{
+    padding: 0.4rem 0.5rem;
+    background:#c5a80b;
+    border-radius: 0.5rem;
+    color: white;
+    letter-spacing: 1px;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    gap: 6px;
+}
+.button-succses{
+    padding: 0.4rem 0.5rem;
+    background-color: #4caf50;
+    border-radius: 0.5rem;
+    color: white;
+    letter-spacing: 1px;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    gap: 6px;
+}
+.button-delete{
+    padding: 0.4rem 0.5rem;
+    background-color: #b60a0a;
+    border-radius: 0.5rem;
+    color: white;
+    letter-spacing: 1px;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    gap: 6px;
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+.containerSuccsesMessages{
+    position: fixed;
+    top:90px;
+
+    left: 50%; /* Разместить по горизонтали в середине */
+    transform: translate(-50%, -50%); /* Сдвигаем обратно на половину размеров элемента */
+    z-index: 1000000;
+}
+/* poppins-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/poppins-v20-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* dm-sans-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/dm-sans-v11-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* dm-sans-500 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/dm-sans-v11-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* dm-sans-700 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/dm-sans-v11-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* dm-sans-700italic - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'DM Sans';
+    font-style: italic;
+    font-weight: 700;
+    src: url('../fonts/dm-sans-v11-latin-700italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-500 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/poppins-v20-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-700 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/poppins-v20-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* poppins-900 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 900;
+    src: url('../fonts/poppins-v20-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}

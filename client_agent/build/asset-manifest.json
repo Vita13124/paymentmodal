@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/agent/static/css/main.e336e339.css",
+    "main.js": "/agent/static/js/main.5d54c92c.js",
+    "static/media/Montserrat-Bold.svg": "/agent/static/media/Montserrat-Bold.165ff0f48797c2bfa717.svg",
+    "static/media/Montserrat-Regular.svg": "/agent/static/media/Montserrat-Regular.d7faa247e52835ac2b4a.svg",
+    "static/media/Montserrat-Black.svg": "/agent/static/media/Montserrat-Black.a621d898c74f2031b365.svg",
+    "static/media/Montserrat-Light.svg": "/agent/static/media/Montserrat-Light.d48e0efcfd560dd02629.svg",
+    "static/media/Montserrat-Light.eot": "/agent/static/media/Montserrat-Light.ba2217abd9546b8fdbd9.eot",
+    "static/media/Montserrat-Regular.eot": "/agent/static/media/Montserrat-Regular.9c9305e4f5f841916b9c.eot",
+    "static/media/Montserrat-Light.ttf": "/agent/static/media/Montserrat-Light.e9d136fa4f930de21c84.ttf",
+    "static/media/Montserrat-Regular.ttf": "/agent/static/media/Montserrat-Regular.cdf9f523ed9d08f0bd88.ttf",
+    "static/media/Montserrat-Bold.eot": "/agent/static/media/Montserrat-Bold.4a4a31f4227b7b664e9f.eot",
+    "static/media/Montserrat-Bold.ttf": "/agent/static/media/Montserrat-Bold.33afc8cccf795115fa73.ttf",
+    "static/media/Montserrat-Black.eot": "/agent/static/media/Montserrat-Black.faf61fbf29b6f052da61.eot",
+    "static/media/Montserrat-Black.ttf": "/agent/static/media/Montserrat-Black.70a3a681be45c7e15d7a.ttf",
+    "static/media/Montserrat-Bold.woff": "/agent/static/media/Montserrat-Bold.85198a67480aa0030bd3.woff",
+    "static/media/Montserrat-Regular.woff": "/agent/static/media/Montserrat-Regular.29974d507a0c3cd1632a.woff",
+    "static/media/Montserrat-Light.woff": "/agent/static/media/Montserrat-Light.3a31a5e977cdbda07983.woff",
+    "static/media/Montserrat-Black.woff": "/agent/static/media/Montserrat-Black.3a4efae480dc3343186a.woff",
+    "static/media/dm-sans-v11-latin-700italic.woff2": "/agent/static/media/dm-sans-v11-latin-700italic.2141905dd2dfc99eb226.woff2",
+    "static/media/dm-sans-v11-latin-500.woff2": "/agent/static/media/dm-sans-v11-latin-500.82c42c7339eddd68c79d.woff2",
+    "static/media/dm-sans-v11-latin-700.woff2": "/agent/static/media/dm-sans-v11-latin-700.6261bc7f59cc2e5f8f29.woff2",
+    "static/media/dm-sans-v11-latin-regular.woff2": "/agent/static/media/dm-sans-v11-latin-regular.71edbde4a8ed19eeef94.woff2",
+    "static/media/poppins-v20-latin-regular.woff2": "/agent/static/media/poppins-v20-latin-regular.405055dd680fa1dcdfa2.woff2",
+    "static/media/poppins-v20-latin-700.woff2": "/agent/static/media/poppins-v20-latin-700.d86662fe776dae29ea78.woff2",
+    "static/media/poppins-v20-latin-500.woff2": "/agent/static/media/poppins-v20-latin-500.08491d3f7fe7ae88ef44.woff2",
+    "static/media/poppins-v20-latin-900.woff2": "/agent/static/media/poppins-v20-latin-900.7b1a4c85ba657964c6b6.woff2",
+    "index.html": "/agent/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.e336e339.css",
+    "static/js/main.5d54c92c.js"
+  ]
+}

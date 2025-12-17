@@ -1,0 +1,50 @@
+.main{
+
+    height: 400px;
+    background-size: contain; /* Измените на contain для полного отображения изображения */
+    background-position: top center; /* Позиция верхнего центра */
+    background-repeat: no-repeat; /* Избегает повторения изображения */
+    border-radius: 10px;
+
+
+
+}
+.continaer{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:30px;
+    height: 400px;
+    font-size: 25px;
+
+    padding: 10px;
+    background: linear-gradient(315deg, rgb(40, 3, 47) 0%, rgba(184, 132, 243, 0.55) 100%);
+    font-family: Poppins, sans-serif;
+    color: white;
+    letter-spacing: 0.6px;
+
+    border-radius: 10px;
+}
+button{
+    display: flex;
+    align-items: center;
+    background-color: #4caf50;
+    border-radius: .5rem;
+    color: #fff;
+    display: flex;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    gap: 6px;
+    letter-spacing: 1px;
+    padding: .4rem 1rem;
+}
+@media (max-width: 1000px) {
+    .continaer {
+        height: 214px;
+
+
+
+    }
+}

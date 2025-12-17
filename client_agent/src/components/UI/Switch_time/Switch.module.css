@@ -1,0 +1,60 @@
+.switchContainer {
+    display: flex;
+    align-items: center;
+    /*width: 300px; !* Задаем фиксированную ширину контейнера *!*/
+    border-radius:5px;
+    overflow: hidden;
+}
+
+.switchLabel {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 0.5rem;
+    flex: 1;
+    justify-content: center;
+    background-color: #181c3d;
+    color: white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    width: 150px; /* Задаем фиксированную ширину метки */
+    box-sizing: border-box; /* Учитываем padding в общей ширине */
+
+
+    user-select: none;
+   
+}
+.disable_label{
+    opacity: 0.3;
+}
+
+.active {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.switchSlider {
+    width: calc(50% + 1px);
+    height: 100%;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: margin-left 0.3s ease;
+
+}
+@media screen and (max-width:800px) {
+    .switchLabel{
+        font-weight: 400;
+        font-size: 14px;
+        border-radius: 5px;
+    }
+    .switchContainer{
+        flex-direction: column;
+        gap:10px;
+    }
+    .switchLabel{
+        width: 100%;
+        white-space: nowrap;
+    }
+}

@@ -1,0 +1,16 @@
+:root {
+    --icon-vk: #07f;
+    --icon-vk-hover: #006be5;
+    --icon-youtube: red;
+    --icon-youtube-hover: #e50000;
+    --icon-discord: #5865f2;
+    --icon-discord-hover: #4856f0;
+    --color-accent: #0af;
+    --color-background: white;
+    --stroke-width: calc(1em / 16);
+    --font-size: 10vmin;
+    --font-weight: 700;
+    --letter-spacing: calc(1em / 8);
+    --max_width_roulete:999px;
+    --min_height_roulete:600px;
+}

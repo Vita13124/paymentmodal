@@ -1,0 +1,154 @@
+.toast {
+
+    display: block;
+
+    border-radius: 12px;
+    background: #181c3d!important;
+
+    padding: 20px 35px 20px 25px;
+
+    box-shadow: 0 6px 20px -5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transform: translateX(0%);
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.35);
+    z-index: 100;
+    animation: errorAppear 1s ease-in-out;
+    animation-fill-mode: forwards;
+}
+.message span{
+    color:greenyellow;
+}
+@keyframes errorAppear {
+    0% {
+        opacity: 0;
+
+    }
+    100% {
+        opacity: 1;
+
+    }
+}
+
+.toast.active {
+    transform: translateX(0%);
+}
+.toast.disable{
+    animation: disAppear 0.4s ease-in-out;
+    animation-fill-mode: forwards;
+}
+@keyframes disAppear {
+    0% {
+        opacity: 1;
+
+    }
+    100% {
+        opacity: 0;
+
+    }
+}
+
+
+
+.toast .toast-contentInf {
+    display: flex;
+    align-items: center;
+}
+
+.toast-contentInf .infor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    min-width: 35px;
+    background-color: #2f2fe5 !important;
+
+    color: #fff;
+    font-size: 50px;
+    border-radius: 50%;
+}
+
+.toast-contentInf .message {
+    display: flex;
+    flex-direction: column;
+    margin: 0 20px;
+}
+
+.message .text {
+    font-size: 16px;
+    font-weight: 400;
+    color: whitesmoke;
+    font-family: Poppins, sans-serif
+}
+
+.message .text.text-1 {
+    font-weight: 600;
+    color: whitesmoke;
+}
+
+.toast .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    padding: 5px;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.toast .close:hover {
+    opacity: 1;
+}
+
+.toast .progressInf {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 100%;
+
+}
+
+.toast .progressInf:before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #2f2fe5 !important;
+}
+
+.progressInf.active:before {
+    animation: progress 3s linear forwards;
+}
+@keyframes progress {
+    100% {
+        right: 100%;
+    }
+}
+.toast:not(.show){
+    display: block !important;
+}
+.fa-xmark.close{
+    color:red;
+}
+.fa.close:hover{
+    color:red;
+    border: none !important; /* Или border: 0; */
+
+}
+.hover_close:hover{
+    color: red !important;
+
+}
+.infor{
+    font-size: 40px !important;
+    color: #2f2fe5 !important;
+}
+/*.tel{*/
+/*    text-align: center;*/
+/*    display: flex;*/
+/*    width: 100%;*/
+
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*}*/

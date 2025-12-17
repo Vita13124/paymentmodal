@@ -1,0 +1,103 @@
+.select-container {
+    position: relative;
+    font-family: sans-serif;
+    width: 100%;
+}
+
+@keyframes Appear {
+    0% {
+        opacity: 0;
+
+    }
+
+    100% {
+        opacity: 1;
+
+    }
+}
+
+.select-trigger {
+    border: 1px solid #cccccc30;
+    padding: 10px;
+    background: #1a2241f3;
+    color: whitesmoke;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.select-dropdown {
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #1a2241f3;
+    color: whitesmoke;
+    border-top: none;
+    z-index: 10;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 5px;
+    border-radius: 10px;
+    animation: errorAppear 0.3s ease-in-out;
+    animation-fill-mode: forwards;
+}
+
+.select-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid rgb(115, 130, 151);
+    background-color: #1a2241a4;
+    outline: none;
+    color: whitesmoke;
+}
+
+.select-options {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.select-options::-webkit-scrollbar {
+    width: 12px;
+}
+
+.select-options::-webkit-scrollbar-track {
+    background: #030b2ca4;
+    border-radius: 4px;
+}
+
+.select-options::-webkit-scrollbar-thumb {
+    background-color: gold;
+    border-radius: 4px;
+   
+}
+
+.select-options::-webkit-scrollbar-thumb:hover {
+    background-color: #888;
+}
+
+.select-option {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.select-option:hover {
+    background: #22306af3;
+    border-radius: 10px;
+}
+
+.select-no-results {
+    padding: 10px;
+    color: whitesmoke;
+    text-align: center;
+}
+
+.arrow {
+    margin-left: 8px;
+    font-size: 10px;
+}

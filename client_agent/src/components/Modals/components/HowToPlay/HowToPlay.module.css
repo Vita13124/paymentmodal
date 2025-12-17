@@ -1,0 +1,70 @@
+.containerInfo{
+    display: flex;
+    justify-content: space-between;
+    
+    gap:20px;
+}
+.containerCircles{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    
+    background: rgba(17,23,32,.75);
+    padding: 10px;
+    border-radius: 10px;
+
+}
+.circle{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+
+}
+.circleMini{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgb(47, 62, 87);
+    
+
+}
+.infoBlock{
+    display: flex;
+    justify-content: center ;
+    width: 300px;
+}
+.buttonChoice{
+    text-align: center;
+    font-size: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    width:39px;
+    height:39px;
+    border-radius: 10px;
+    background-color: #293069a6;
+    cursor: pointer;
+}
+.wrapperButton{
+    display: flex;
+    align-items: center;
+}
+@media screen and (max-width:800px) {
+    .containerInfo{
+        gap:0;
+    }
+    .infoBlock{
+        width: 100%;
+    }
+}
