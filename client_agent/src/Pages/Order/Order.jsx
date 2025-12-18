@@ -174,7 +174,7 @@ function Order() {
                                 <i style={{ fontSize: "30px" }} class="fa-solid fa-circle-exclamation"></i>
 
                                 <div
-
+                                    style={{textTransform:"uppercase"}}
                                     dangerouslySetInnerHTML={{
                                         __html:
                                             ` Прикрепите чек вовремя, иначе заявка отменится, вернуть средства будет невозможно `,

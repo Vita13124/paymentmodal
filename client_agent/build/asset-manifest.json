@@ -1,7 +1,8 @@
 {
   "files": {
-    "main.css": "/agent/static/css/main.e336e339.css",
-    "main.js": "/agent/static/js/main.11b83220.js",
+    "main.css": "/agent/static/css/main.86a489c2.css",
+    "main.js": "/agent/static/js/main.2a9b2655.js",
+    "static/media/ЧЕКИ.pdf": "/agent/static/media/ЧЕКИ.9fd26f83bd4cf461039a.pdf",
     "static/media/Montserrat-Bold.svg": "/agent/static/media/Montserrat-Bold.165ff0f48797c2bfa717.svg",
     "static/media/Montserrat-Regular.svg": "/agent/static/media/Montserrat-Regular.d7faa247e52835ac2b4a.svg",
     "static/media/Montserrat-Black.svg": "/agent/static/media/Montserrat-Black.a621d898c74f2031b365.svg",
@@ -29,7 +30,7 @@
     "index.html": "/agent/index.html"
   },
   "entrypoints": [
-    "static/css/main.e336e339.css",
-    "static/js/main.11b83220.js"
+    "static/css/main.86a489c2.css",
+    "static/js/main.2a9b2655.js"
   ]
 }
